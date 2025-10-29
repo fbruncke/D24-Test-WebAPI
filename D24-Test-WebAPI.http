@@ -1,0 +1,6 @@
+@D24_Test_WebAPI_HostAddress = http://localhost:5233
+
+GET {{D24_Test_WebAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

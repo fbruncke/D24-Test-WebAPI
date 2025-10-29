@@ -1,0 +1,8 @@
+docker build -t d24api .
+
+docker run -d --rm -p 8080:8080 --name d24apirtest d24api
+
+See postman collection:
+D24-validate
+
+
